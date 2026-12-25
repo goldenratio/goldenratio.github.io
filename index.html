@@ -125,26 +125,26 @@
       margin-bottom: 20px;
     }
 
-    #open-source li {
+    .projects li {
       margin: 0;
       padding: 8px 0;
     }
 
-    #open-source li:first-child {
+    .projects li:first-child {
       padding-top: 0;
     }
 
-    #open-source li:last-child {
+    .projects li:last-child {
       padding-bottom: 0;
     }
 
-    #open-source li>div+div {
+    .projects li>div+div {
       margin-top: 2px;
       font-size: 14px;
       color: var(--muted);
     }
 
-    #open-source li a {
+    .projects li a {
       font-weight: 500;
     }
   </style>
@@ -161,34 +161,33 @@
           <a href="https://github.com/goldenratio" title="GitHub">GitHub</a> |
           <a href="https://codeberg.org/goldenratio" title="Codeberg">Codeberg</a>
         </li>
-        <li>
-          <a href="https://bsky.app/profile/karthikvj.bsky.social" title="Bluesky">Bluesky</a>
-        </li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section>
+    <section class="projects">
       <h2>Projects</h2>
 
       <ul>
         <li>
-          <a href="https://labrat.mobi/" title="labrat.mobi">labrat.mobi</a>
+          <div><a href="https://labrat.mobi/" title="labrat.mobi">labrat.mobi</a></div>
+          <div>A collection of games built for the mobile web.</div>
         </li>
         <li>
-          <a href="https://oktools365.web.app/" title="okTools365">okTools365</a>
+          <div><a href="https://oktools365.web.app/" title="okTools365">okTools365</a></div>
+          <div>Privacy-focused online tools for editing images and files.</div>
         </li>
       </ul>
     </section>
 
-    <section id="open-source">
+    <section class="projects">
       <h2>Open Source Projects</h2>
 
       <ul>
         <li>
           <div><a href="https://github.com/goldenratio/super-ecs" title="super-ecs">super-ecs</a></div>
-          <div>Entity Component System library for JavaScript/TypeScript games</div>
+          <div>Entity Component System library for JavaScript/TypeScript games.</div>
         </li>
         <li>
           <div><a href="https://codeberg.org/goldenratio/kopitiam" title="kopitiam">kopitiam</a></div>
@@ -196,7 +195,7 @@
         </li>
         <li>
           <div><a href="https://codeberg.org/goldenratio/sheet" title="sheet">sheet</a></div>
-          <div>Texture Packer</div>
+          <div>Texture Packer.</div>
         </li>
       </ul>
     </section>
