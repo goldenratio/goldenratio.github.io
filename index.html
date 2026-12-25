@@ -1,57 +1,213 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
-<head lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>g0ld3nrati0</title>
-  <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
-  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 
-  <meta name="resource-type" content="document">
-  <meta name="audience" content="all">
+  <meta name="description"
+    content="Karthik Jayakumar's personal website featuring side projects, open source software, tools and games.">
+  <meta name="author" content="Karthik Jayakumar">
+
+  <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Karthik Jayakumar — g0ld3nrati0">
+  <meta property="og:description" content="Side projects, open source software, tools and games.">
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f7;
+      --text: #292929;
+      --muted: #666;
+      --link: #315f91;
+      --border: #e3e1dd;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 650;
+      letter-spacing: -0.045em;
+      line-height: 1.3;
+      margin: 0 0 20px;
+    }
+
+    h2 {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+      text-underline-offset: 4px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    ::selection {
+      background: var(--link);
+      color: var(--bg);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 32px 24px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171717;
+        --text: #d4d4d4;
+        --muted: #999;
+        --link: #91b9e8;
+        --border: #353535;
+      }
+    }
+
+    #open-source li {
+      margin: 0;
+      padding: 8px 0;
+    }
+
+    #open-source li:first-child {
+      padding-top: 0;
+    }
+
+    #open-source li:last-child {
+      padding-bottom: 0;
+    }
+
+    #open-source li>div+div {
+      margin-top: 2px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    #open-source li a {
+      font-weight: 500;
+    }
+  </style>
 
 </head>
 
 <body>
-  <h2>Karthik Jayakumar</h2>
+  <header>
+    <h1>Karthik Jayakumar</h1>
 
-  <div>
-    <ul>
-      <li><a href="https://github.com/goldenratio">Github</a> | <a href="https://codeberg.org/goldenratio">Codeberg</a>
-      </li>
-      <li><a href="https://bsky.app/profile/karthikvj.bsky.social">bsky</a> </li>
-    </ul>
-  </div>
+    <nav aria-label="Social profiles">
+      <ul>
+        <li>
+          <a href="https://github.com/goldenratio" title="GitHub">GitHub</a> |
+          <a href="https://codeberg.org/goldenratio" title="Codeberg">Codeberg</a>
+        </li>
+        <li>
+          <a href="https://bsky.app/profile/karthikvj.bsky.social" title="Bluesky">Bluesky</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
-  <h3>Projects</h3>
-  <div>
-    <ul>
-      <li><a href="https://labrat.mobi/">labrat.mobi</a></li>
-      <li><a href="https://oktools365.web.app/">okTools365</a></li>
-    </ul>
-  </div>
+  <main>
+    <section>
+      <h2>Projects</h2>
 
-  <h3>Open Source Projects</h3>
-  <div>
-    <ul>
-      <li><a href="https://github.com/goldenratio/super-ecs">super-ecs</a> - Entity Component System library
-        for JavaScript/TypeScript games</li>
-      <li><a href="https://codeberg.org/goldenratio/kopitiam">kopitiam</a> - A lightweight runtime that runs JavaScript
-        Canvas 2D as standalone desktop app.</li>
-      <li><a href="https://codeberg.org/goldenratio/sheet">sheet</a> - Texture Packer</li>
-    </ul>
-  </div>
+      <ul>
+        <li>
+          <a href="https://labrat.mobi/" title="labrat.mobi">labrat.mobi</a>
+        </li>
+        <li>
+          <a href="https://oktools365.web.app/" title="okTools365">okTools365</a>
+        </li>
+      </ul>
+    </section>
 
+    <section id="open-source">
+      <h2>Open Source Projects</h2>
 
-  <h3>Archive</h3>
-  <div>
-    <ul>
-      <li><a href="https://karthikeyanvj.newgrounds.com/games">Flash Games</a></li>
-      <li><a href="https://github.com/goldenratio/xbmc-web-remote">XBMC Web Remote</a></li>
-      <li><a href="https://karthikeyanvj.neocities.org/">Geocities</a></li>
-    </ul>
-  </div>
+      <ul>
+        <li>
+          <div><a href="https://github.com/goldenratio/super-ecs" title="super-ecs">super-ecs</a></div>
+          <div>Entity Component System library for JavaScript/TypeScript games</div>
+        </li>
+        <li>
+          <div><a href="https://codeberg.org/goldenratio/kopitiam" title="kopitiam">kopitiam</a></div>
+          <div>A lightweight runtime that runs JavaScript Canvas 2D as a standalone desktop app.</div>
+        </li>
+        <li>
+          <div><a href="https://codeberg.org/goldenratio/sheet" title="sheet">sheet</a></div>
+          <div>Texture Packer</div>
+        </li>
+      </ul>
+    </section>
 
+    <section>
+      <h2>Archive</h2>
 
+      <ul>
+        <li>
+          <a href="https://karthikeyanvj.newgrounds.com/games" title="My Flash games">Flash Games</a>
+        </li>
+        <li>
+          <a href="https://github.com/goldenratio/xbmc-web-remote" title="XBMC Web Remote">XBMC
+            Web Remote</a>
+        </li>
+        <li>
+          <a href="https://karthikeyanvj.neocities.org/" title="Geocities">Geocities</a>
+        </li>
+      </ul>
+    </section>
+  </main>
 
 </body>
 
